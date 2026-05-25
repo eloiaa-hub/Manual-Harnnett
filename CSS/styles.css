@@ -1,0 +1,17 @@
+/* Exemple de CSS personalitzat */
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif Sans, sans-serif;
+  
+}
+
+[data-md-color-scheme="claro"] {
+  --md-primary-fg-color:        #e66407db;
+  --md-primary-fg-color--light: #ECB7B7;
+  --md-primary-fg-color--dark:  #90030C;
+  background-color: #ffffff
+
+}
+[data-md-color-scheme="slate"] {
+    --md-hue: 210;
+  background-color: #141313 
+}
